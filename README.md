@@ -13,6 +13,8 @@ Keith has 20 years in enterprise technology and doesn't write code. The commits 
 | [**Petrable**](https://github.com/kafworlddigital/petrable-open) | Describe a website and it is built in your own browser. [Try it](https://kafworlddigital.github.io/petrable-open/ai/), no account needed. Built on Rilable by Riley Brown. |
 | [**Claude plugins**](https://github.com/kafworlddigital/kaf-claude-plugins) | Three plugins listed in Claude's plugin directory: phone lessons from a deck, how a company buys, and an AI security check for small businesses. |
 | [**Plugins for large deals**](https://github.com/kafworlddigital/kaf-enterprise-plugins) | Bid decisions, discounts, pilots, business cases and CRM rollouts. Public source, not in the directory yet. |
+| [**Studio skills**](https://github.com/kafworlddigital/studio-skills) | Four skills for Claude: spot generic work, keep a brand consistent, draw and check a part, and turn a floor plan into 3D. |
+| [**Gear drawing check**](https://github.com/kafworlddigital/gear-drawing-check) | One gear drawing, and a checker tested with ten planted mistakes. An engineer turned down our first two drawings, so [we started again](https://kafworlddigital.com/lab/gearbox/). |
 | [**Spoken Notes**](https://github.com/kafworlddigital/spoken-notes-open) and [**Camera Takes**](https://github.com/kafworlddigital/camera-takes-open) | Two Mac tools that keep recordings and typed notes on your own machine and match them by time. |
 
 ## Fixes for other people's projects
