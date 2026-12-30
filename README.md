@@ -2,7 +2,7 @@
 
 # KAF World Digital
 
-A London studio. We build AI for sales teams, on Salesforce and Claude. AI agents do the building and testing, and Keith Fleishman reviews and signs the client work.
+KAF World Digital is an applied AI studio in London. We put AI to work on real jobs, starting with our own. AI agents do the building and testing, and Keith Fleishman reviews and signs the client work.
 
 Keith has 20 years in enterprise technology and doesn't write code. The commits here are the work of Claude and Codex, under his direction.
 
