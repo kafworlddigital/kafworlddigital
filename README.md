@@ -23,6 +23,8 @@ Keith has 20 years in enterprise technology and doesn't write code. The commits 
 - [**GTM Skills**](https://github.com/prosyo-ai/gtm-skill/pull/1): a skill that finds who could introduce you. Merged.
 - [**Dealora**](https://github.com/Leonxu6/dealora/pull/90): UK research sources, and a check before it emails a sole trader. Merged.
 - [**Coastliner**](https://github.com/Bechir-Lahoueg/Coastliner-NabeulEdition/pull/3): dawn and sunset light for a boat simulator. Merged.
+- [**Orca**](https://github.com/stablyai/orca/pull/97952): the phone editor showed "Setup ##" where the heading should read "Setup". Open, waiting for review.
+- [**Blood Browser**](https://github.com/context-dot-dev/blood-browser/pull/1112): a heading ending in "#" lost the sign when a page was turned into text. Open, waiting for review.
 - [**Temporal Python samples**](https://github.com/temporalio/samples-python/pull/469): match each approval to its own request. Open, waiting for review.
 
 ## Find us
