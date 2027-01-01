@@ -17,15 +17,27 @@ Keith has 20 years in enterprise technology and doesn't write code. The commits 
 | [**Gear drawing check**](https://github.com/kafworlddigital/gear-drawing-check) | One gear drawing, and a checker tested with ten planted mistakes. An engineer turned down our first two drawings, so [we started again](https://kafworlddigital.com/lab/gearbox/). |
 | [**Spoken Notes**](https://github.com/kafworlddigital/spoken-notes-open) and [**Camera Takes**](https://github.com/kafworlddigital/camera-takes-open) | Two Mac tools that keep recordings and typed notes on your own machine and match them by time. |
 
-## Fixes for other people's projects
+## Our work on other people’s projects
 
-- [**T3 Code**](https://github.com/pingdotgg/t3code/pull/66096): adding a condition could silently switch off a keyboard shortcut. Our fix, finished and merged by the maintainer.
-- [**GTM Skills**](https://github.com/prosyo-ai/gtm-skill/pull/1): a skill that finds who could introduce you. Merged.
-- [**Dealora**](https://github.com/Leonxu6/dealora/pull/90): UK research sources, and a check before it emails a sole trader. Merged.
-- [**Coastliner**](https://github.com/Bechir-Lahoueg/Coastliner-NabeulEdition/pull/3): dawn and sunset light for a boat simulator. Merged.
-- [**Blood Browser**](https://github.com/context-dot-dev/blood-browser/pull/1112): a heading ending in "#" lost the sign when a page was turned into text. Merged.
-- [**Orca**](https://github.com/stablyai/orca/pull/97952): the phone editor showed "Setup ##" where the heading should read "Setup". Merged.
-- [**Temporal Python samples**](https://github.com/temporalio/samples-python/pull/469): match each approval to its own request. Open, waiting for review.
+### Merged
+
+- **Coastliner**. We [stopped distant reflections from breaking into white specks](https://github.com/Bechir-Lahoueg/Coastliner-NabeulEdition/pull/2) and [brought sunlight to dawn and sunset](https://github.com/Bechir-Lahoueg/Coastliner-NabeulEdition/pull/3) in the boat simulator.
+- [**Orca**](https://github.com/stablyai/orca/pull/97952). The phone editor now shows “Setup” where it used to show “Setup ##”.
+- [**Blood Browser**](https://github.com/context-dot-dev/blood-browser/pull/1112). A heading that ends in a number sign keeps it when the browser converts the page to text.
+- **T3 Code**. Adding a condition could silently disable a keyboard shortcut. We [submitted a fix](https://github.com/pingdotgg/t3code/pull/65362). The maintainer [finished and merged it](https://github.com/pingdotgg/t3code/pull/66096).
+- [**GTM Skills**](https://github.com/prosyo-ai/gtm-skill/pull/1). A skill that finds people who could introduce you to a prospective customer.
+- [**Dealora**](https://github.com/Leonxu6/dealora/pull/90). UK research sources and a check before the app emails a sole trader.
+
+### Goose · awaiting a design decision
+
+We [reproduced a bug in Goose Desktop](https://github.com/aaif-goose/goose/issues/13836#issuecomment-8054591244) that could drop a queued message when someone opened an eleventh chat. We [tested HaroonTaufiq’s patch](https://github.com/aaif-goose/goose/issues/13836#issuecomment-8184325726) and found another case. If you clicked “Send now” and opened Settings before the server rejected the message, it could disappear.
+
+We proposed putting the message back in the queue. [HaroonTaufiq agreed](https://github.com/aaif-goose/goose/issues/13836#issuecomment-8286809298). We’re waiting for the maintainers to decide where Goose should store queued messages before opening a pull request.
+
+### Open pull requests
+
+- **Temporal Python samples**. [Match each approval to its own request](https://github.com/temporalio/samples-python/pull/469) and [only delete an item when the reviewer approves](https://github.com/temporalio/samples-python/pull/474).
+- [**Orca**](https://github.com/stablyai/orca/pull/38183). Show what each model supports as you move through the list.
 
 ## Find us
 
