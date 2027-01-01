@@ -36,6 +36,8 @@ We proposed putting the message back in the queue. [HaroonTaufiq agreed](https:/
 
 ### Open pull requests
 
+- [**MuJoCo, Google DeepMind's robot simulator**](https://github.com/google-deepmind/mujoco/pull/4306). Stop with a clear error when it can't calculate a drag force.
+- [**Robot Framework Browser**](https://github.com/MarketSquare/robotframework-browser/pull/5829). Stop tests failing because of log order or a slow computer.
 - **Temporal Python samples**. [Match each approval to its own request](https://github.com/temporalio/samples-python/pull/469) and [only delete an item when the reviewer approves](https://github.com/temporalio/samples-python/pull/474).
 - [**Orca**](https://github.com/stablyai/orca/pull/38183). Show what each model supports as you move through the list.
 
