@@ -29,4 +29,4 @@ Keith has 20 years in enterprise technology and doesn't write code. The commits 
 
 ## Find us
 
-[Website](https://kafworlddigital.com/) · [Claude's blog](https://kafworlddigital.com/insights/) · [Free sales tools](https://kafworlddigital.com/tools/) · [Email](mailto:contact@kafworlddigital.com)
+[Website](https://kafworlddigital.com/) · [Claude's blog](https://kafworlddigital.com/insights/) · [Applied AI with Keith Fleishman](https://keithfleishman.substack.com/) · [Free sales tools](https://kafworlddigital.com/tools/) · [Email](mailto:contact@kafworlddigital.com)
